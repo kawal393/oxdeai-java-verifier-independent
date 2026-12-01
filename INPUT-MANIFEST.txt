@@ -1,0 +1,25 @@
+OxDeAI #426 Java track — allowed inputs copied from oxdeai/oxdeai@e288167
+Source rule: docs/spec/** and SPEC.md ONLY. No other path was read or copied.
+
+ef6823127b2bb0a0f700c6625808e13003da9f70a089f4ad6c7727c309a6f916     48361  SPEC.md
+732a57cee8129f983b7822e9cd451b38f233fabb6eff1e1a621e6cecd217a0ca       712  docs/spec/README.md
+ae9e4a807052e137513a331d57876da3ee9ba26dcc98680c49db46aec5fbaefd     31721  docs/spec/artifacts/authorization-v1.md
+29187bcaf342e125d49472575759b8f7592b4aae923e12819b5ffc9acdd5cbdd     20240  docs/spec/artifacts/delegation-v1.md
+c0d7f4a1e0d57d85dbdab6d3655aa2288e093722b3da924ad5b6bceea7f923f7     17994  docs/spec/artifacts/signed-krl-v1.md
+7a2f9dace7dab64b3e81ba39f86326cee15e0969d2f7c28fbee87570304aed76     25654  docs/spec/conformance/conformance-v1.md
+8adf1e4acf60befbb9ae0dd6a9fcf2415d2b658e319e783e43f2445e90abcb40      3612  docs/spec/conformance/test-vectors-v1.md
+0ab7b1afad65194d6faedf4c140dcd892214606e855b30b28f4e0e83e5b6ec75      4893  docs/spec/core/canonicalization-v1.md
+4e639861b01f5044a346a115738f11c9366b9d4c17a280a189f8fd569447fed9      6001  docs/spec/core/eta-core-v1.md
+baf145043de06aadcf4ba0fa22784a6decac179048c5931cf13d4c5c7fda9973     21380  docs/spec/core/trusted-time-v1.md
+cc0ec4b4b8058deb1a031ebe4a9633bbdd0fcb5f54bfc312388705b3d4c37d71     15454  docs/spec/enforcement/pep-gateway-v1.md
+f4337dbbd05f58968a8c3ab1a1e8b6de78bde28c668324c261317e61e35287cf     35145  docs/spec/interoperability/external-provider-profile.md
+9398577f5ce003bd719363039176df02e7eb51add91904965d4c95e1170d7e2a     24697  docs/spec/state-provider-requirements.md
+a1e2d682a9926f9100f81e5c9afc8693bce9885c7cb64f35b812e5905f0fdd20     19594  docs/spec/test-vectors/authorization-precedence-v1.json
+0ba9761e1c31badffb21de7f5746a0b4f588c6ebc2d7113c024738448538961d     13196  docs/spec/test-vectors/authorization-v1.json
+ad8a1d2573ded7617753f1b39040484607aade737b34dc4fe9c0fbe409c22eb7     10908  docs/spec/test-vectors/authorization-wire-encoding-v1.json
+0483ce636f97f69b19a854700535d8fab6bfd8c9ec1f9d3a56423a4fa29cbe82      3384  docs/spec/test-vectors/canonicalization-v1.json
+4a2228c43aeee31b5d2f99358628b62f6d3aa5f93f61402bb47cf8192929955b     26575  docs/spec/test-vectors/delegation-vectors-v1.json
+e7c9c9fed669b3142accf26cb8c22d4b56114669f4ba75d3d28e1d4e1ad89966      8438  docs/spec/test-vectors/pep-vectors-v1.json
+9b9440fba8526d08f08df963fccbfbe8b915228768c9b80b41d2e013d6f52dab      8673  docs/spec/test-vectors/profile-c-state-verification.json
+fe08302c95a5813b8e00246d176d0f2fd952ea74e67370f3f77a9ba693f47f50     13864  docs/spec/test-vectors/signed-krl-v1.json
+232b2a5ae118b6af8e7b784e0ae0a4075e442fba8b609b5fe2cc533aaceee962     16365  docs/spec/verification/verification-v1.md
