@@ -74,4 +74,17 @@ Maintained in order, appended as the work proceeds.
   to select the allowed inputs; no file outside the allowed set was opened.
 - 2026-12-02 — The 22 allowed input files copied; hashes recorded in
   INPUT-MANIFEST.txt.
-- (Spec files are logged individually as the implementation reads them.)
+- 2026-12-02 — Implementation read, in order: `docs/spec/core/canonicalization-v1.md`,
+  `docs/spec/verification/verification-v1.md`,
+  `docs/spec/artifacts/authorization-v1.md`, `SPEC.md` (§11 key sets),
+  `docs/spec/conformance/conformance-v1.md`,
+  `docs/spec/conformance/test-vectors-v1.md`, and the four corpora under
+  `docs/spec/test-vectors/`.
+- 2026-12-02 — Corpora run against the finished implementation. Results:
+  precedence 15/15, wire-encoding 10/10, authorization-v1 12/12,
+  canonicalization 11/11 — 48/48, verdict, determining code and step.
+  Full tables in `results/`. Inputs re-verified against INPUT-MANIFEST.txt
+  before and after the runs: 22/22 hashes match.
+- 2026-12-02 — Fourteen points the pinned text does not decide were recorded
+  in SPEC-GAPS.md, each with the fail-closed reading implemented; they are
+  filed on the specification discussion (#430) as that register directs.

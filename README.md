@@ -48,10 +48,36 @@ classified as implementation bug, reference bug, or spec gap, and spec gaps
 are filed on the specification discussion issue (#430) with the fail-closed
 reading chosen.
 
+## Run it
+
+Requires a JDK (17+). From a clean clone:
+
+```sh
+./run-corpus.sh all
+```
+
+compiles the verifier and runs all four corpora in the issue's order,
+printing one table per corpus (case id | verdict | determining code | step |
+expected | match/mismatch) and verifying the inputs against
+INPUT-MANIFEST.txt. A single corpus can be run by naming its file, e.g.
+`./run-corpus.sh authorization-precedence-v1.json`.
+
 ## Status
 
-Implementation in progress. Build and corpus results will appear here and in
-`results/` as each corpus is run.
+Complete against the pinned baseline. Results (2 December 2026):
+
+| corpus | matched |
+|---|---|
+| authorization-precedence-v1.json | 15/15 |
+| authorization-wire-encoding-v1.json | 10/10 |
+| authorization-v1.json | 12/12 |
+| canonicalization-v1.json | 11/11 |
+
+**48/48 — verdict, determining code and step, zero mismatches.** Full tables
+in [`results/`](results/). Fourteen points the pinned text does not decide
+are recorded in [SPEC-GAPS.md](SPEC-GAPS.md), each with the fail-closed
+reading implemented; one spec inconsistency (SG-013) is stated on the face of
+the authorization-v1 results rather than silently resolved.
 
 ## Licence
 
