@@ -4,10 +4,10 @@
 # Date: 2026-12-02 (Australia/Sydney)
 # Command: ./run-corpus.sh authorization-v1.json
 
-Note (SG-013): case auth-expiry-wins-over-expires-at carries a diagnostics line. The artifact has expiry=1712448000 and expires_at=1712444700, both signature-covered in the nested encoding. verification-v1.md section 9.2 lists AUTH_SIGNATURE_INVALID as a possible outcome; authorization-v1.md section 14 maps this case to EXPIRED only. Per the acceptance rules the determining code is AUTH_EXPIRED (step 11) and the AUTH_SIGNATURE_INVALID reading is recorded as a diagnostic and as SPEC-GAPS entry SG-013. Verdict and determining code match the corpus.
+Note (JV-013): case auth-expiry-wins-over-expires-at carries a diagnostics line. The artifact carries issued_at=1712448000, expiry=1712447100 and expires_at=9999999999, both expiry fields signature-covered in the nested encoding, with now=1712448050 as fixed by the case. verification-v1.md section 9.1 treats additional codes as diagnostics rather than the determining code; authorization-v1.md section 14 maps this case to EXPIRED only. Per the acceptance rules the determining code is AUTH_EXPIRED (step 11) and the AUTH_SIGNATURE_INVALID reading is recorded as a diagnostic and as SPEC-GAPS entry JV-013. Verdict and determining code match the corpus.
 
 == authorization-v1.json (authz) ==
-declared verifier inputs (SG-014): now=1712448050, expectedAudience=pep-gateway.local, expectedIssuer=(none), expectedPolicyId=(none), trustedKeySets=[issuer-1 <- corpus "keys"], consumedAuthIds={}, maxFutureIssuedAtSkewSeconds=300
+declared verifier inputs (JV-014): now=1712448050, expectedAudience=pep-gateway.local, expectedIssuer=(none), expectedPolicyId=(none), trustedKeySets=[issuer-1 <- corpus "keys"], consumedAuthIds={}, maxFutureIssuedAtSkewSeconds=300
 
 | case id | verdict | determining code | step | expected | match/mismatch |
 |---|---|---|---|---|---|
