@@ -16,6 +16,7 @@ seen any other implementation.
   top-level `SPEC.md` replay description was identified by the maintainer,
   who ruled that `docs/spec/**` wins. Replay consumption is out of this
   track's scope in any case.)
+- Repository history: this repository's history is a single publication import. The implementation was developed in the restricted workspace described below and published here as one import; the commit history is not an incremental public development history.
 - This implementation was written from the specification text only.
 
 ## Allowed inputs — the complete list
